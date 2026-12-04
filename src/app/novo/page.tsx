@@ -14,8 +14,7 @@ export default function Novo() {
       tipo: f.get("tipo"), area: f.get("area"), local: f.get("local") || null,
       titulo: f.get("titulo"), texto: f.get("texto"),
     });
-    if (error) return setMsg("Não foi possível enviar. Confira se o título tem 8+ e a descrição 30+ caracteres.");
-    form.reset();
+    if (error) return setMsg("Erro ao enviar: " + error.message);
     setMsg("Recebido. Seu relato será publicado após revisão.");
   }
 
