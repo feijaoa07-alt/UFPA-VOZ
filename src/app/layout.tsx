@@ -16,9 +16,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="pt-BR" className={`${titulo.variable} ${corpo.variable}`}>
       <body>
         <header className="topo">
-          <Link href="/" className="marca">UFPA Voz</Link>
-          <Link href="/novo" className="botao">Publicar relato</Link>
-        </header>
+  <Link href="/" className="marca">UFPA Voz</Link>
+  <nav className="menu">
+    <Link href="/sobre">Quem somos</Link>
+    <Link href="/novo" className="botao">Publicar relato</Link>
+  </nav>
+</header>
         <main>{children}</main>
         <footer className="rodape">Projeto independente de estudantes. Sem vínculo oficial com a UFPA.</footer>
       </body>
