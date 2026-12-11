@@ -20,3 +20,9 @@ main,.topo,.rodape{max-width:760px;margin:auto;padding:0 1rem}
 .isca{position:absolute;left:-9999px}.nota{color:var(--chuva)}.aviso{background:#fff4cc;padding:.8rem;border-radius:6px}
 .rodape{padding:2rem 1rem;color:var(--chuva);font-size:.9rem}
 :focus-visible{outline:3px solid var(--manga);outline-offset:2px}
+.menu{display:flex;align-items:center;gap:1rem}
+.menu a:not(.botao){color:var(--verde);font-weight:600;text-decoration:none}
+.sobre{padding:2rem 0 3rem}
+.sobre h1{font-size:clamp(2rem,6vw,2.8rem);color:var(--verde);margin:0 0 1rem}
+.sobre h2{font-size:1.4rem;margin:2rem 0 .5rem}
+.sobre .destaque{font-size:1.2rem;border-left:5px solid var(--manga);padding-left:1rem}
